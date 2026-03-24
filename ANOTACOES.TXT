@@ -1,0 +1,27 @@
+view -> controller -> model -> banco
+
+banco -> model -> controller -> view
+
+///////////////////////////////////////////////////////
+
+json -> string 
+
+nome e preco = interface
+id = vem separado
+
+/////////////////////////////////////////////////////////////////
+
+dia 23-03-26
+
+criando o repositório no card_giftcard:
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin "endereco".git
+git push -u origin main
+
+.gitignore : ignora o que vai para o git
+
+git clone "link do repositório do git" : baixa um repositório público na sua máquina
